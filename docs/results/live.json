@@ -1,0 +1,12 @@
+{
+ "seconds": 25.0,
+ "frames": 188,
+ "frames_with_face": 8,
+ "granted_frames": 6,
+ "mean_brightness_note": "see live_best.jpg",
+ "distance_min": 0.5004908462512542,
+ "distance_mean": 0.5646946412421578,
+ "distance_max": 0.6906432990044181,
+ "mean_ms_per_frame": 35.723015633024296,
+ "fps": 27.993157416294544
+}
