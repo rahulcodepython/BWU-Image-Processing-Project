@@ -1,8 +1,9 @@
 .venv/
-upstream/
+.lfw_cache/
 __pycache__/
 *.pyc
-*.jpg
-*.jpeg
-*.png
-!university-logo.png
+upstream/
+people/*
+logs/*
+!people/.gitkeep
+!logs/.gitkeep
